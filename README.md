@@ -23,4 +23,3 @@ also:
 * **CarAT:** [code](https://github.com/EmPajak21/CarAT) | [paper](https://doi.org/10.1039/d5gc04348d)
 * **Sketch2Simulation:** [code](https://github.com/OptiMaL-PSE-Lab/Sketch2Simulation) | [paper](https://arxiv.org/abs/2603.24629)
 * **BO in bioprocessing:** [paper](https://doi.org/10.1002/bit.70129)
-* [LinkedIn](https://www.linkedin.com/in/emmapajak/)
